@@ -1,0 +1,15 @@
+student_id,first_name,last_name,email,major,enrollment_year,gpa
+1,Ana,Ramirez,ana.ramirez@example.edu,Computer Science,2020,3.8
+2,Michael,Lee,michael.lee@example.edu,Mathematics,2019,3.2
+3,Sara,Khan,sara.khan@example.edu,Biology,2021,3.9
+4,Jamal,Brown,jamal.brown@example.edu,History,2018,2.7
+5,Emily,Nguyen,emily.nguyen@example.edu,Physics,2022,3.5
+6,Carlos,Santos,carlos.santos@example.edu,English,2017,2.9
+7,Lila,Patel,lila.patel@example.edu,Art,2023,3.1
+8,David,Chen,david.chen[at]example.edu,Engineering,2020,3.6
+9,Nora,Gonzalez,nora.gonzalez@example.edu,Undeclared,2035,3.0
+10,Sam,Johnson,sam.johnson@example.edu,Music,2019,4.5
+11,,Martinez,martinez@example.edu,Law,2021,3.0
+12,Jordan,Smith,jordan.smith@example.edu,Computer Science,2020,
+12,Jordan,Smith,jordan.smith@example.edu,Computer Science,2020,3.4
+

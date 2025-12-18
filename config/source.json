@@ -1,0 +1,7 @@
+{
+  "source_name": "students_csv",
+  "type": "csv",
+  "file_path": "data/students.csv",
+  "target_table": "stg_students",
+  "pk": ["student_id"]
+}

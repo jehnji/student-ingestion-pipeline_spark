@@ -1,0 +1,7 @@
+backports.zoneinfo==0.2.1
+pkg_resources==0.0.0
+psycopg==3.2.13
+py4j==0.10.9.7
+pyspark==3.5.7
+python-dotenv==1.0.1
+typing_extensions==4.13.2

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+
+# Environment variables
+.env
+
+# VS Code local settings (optional)
+.vscode/
+
+# OS junk
+.DS_Store
